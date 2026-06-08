@@ -1,0 +1,116 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#222;
+color:rgb(211, 10, 10);
+padding:15px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:rgb(255, 255, 255);
+text-decoration:none;
+}
+
+.hero{
+height:80vh;
+background:url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:rgb(206, 15, 130);
+}
+
+.hero h2{
+font-size:50px;
+}
+
+.hero button{
+padding:10px 20px;
+margin-top:15px;
+border:none;
+background:orange;
+color:white;
+cursor:pointer;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.hero{
+    background-image: url("beti.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.food-image{
+    text-align:center;
+    margin:30px 0;
+}
+
+.food-image img{
+    width:600px;
+    max-width:90%;
+    border-radius:15px;
+}
+
+
+.menu{
+padding:40px;
+text-align:center;
+background:url("https://images.b");
+
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px auto;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.contact{
+padding:40px;
+text-align:center;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
